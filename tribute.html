@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wangari Maathai – A Tribute</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="tribute.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- Falling leaves canvas -->
+<canvas id="leaf-canvas"></canvas>
+
+<!-- Nav dots -->
+<nav class="nav-dots" aria-label="Page sections">
+  <button class="nav-dot active" data-target="hero" title="Top"></button>
+  <button class="nav-dot" data-target="introduction" title="Who She Was"></button>
+  <button class="nav-dot" data-target="green-belt" title="Green Belt Movement"></button>
+  <button class="nav-dot" data-target="accomplishments" title="Accomplishments"></button>
+  <button class="nav-dot" data-target="legacy" title="Legacy"></button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+ <div class="hero-ring"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">A Tribute</p>
+    <h1>Wangari <em>Maathai</em></h1>
+    <p class="hero-dates">1 April 1940 – 25 September 2011</p>
+    <p class="hero-intro">
+      Environmentalist. Feminist. Nobel Laureate. The woman who planted over 47 million trees —
+      and refused to stop standing up, even when told to kneel.
+    </p>
+    <p class="hero-scroll-hint">Scroll to explore <span>↓</span></p>
+  </div>
+</header>
+
+<!-- DIVIDER -->
+<div class="divider"><span>🌿</span></div>
+
+<main>
+
+  <!-- WHO SHE WAS -->
+  <section id="introduction" class="reveal">
+    <h2>Who She Was</h2>
+    <p>
+      Wangari Muta Maathai was a Kenyan environmental and political activist, and the first African
+      woman to receive the Nobel Peace Prize. Born in Nyeri, Kenya, she grew up during the waning
+      years of British colonial rule — a childhood that would sharpen her understanding of how
+      the destruction of land and the oppression of people are deeply connected.
+    </p>
+    <p>
+      She earned a Bachelor of Science degree from Mount St. Scholastica College in Kansas (1964),
+      a Master of Science from the University of Pittsburgh (1966), and a PhD in Veterinary Anatomy
+      from the University of Nairobi (1971) — becoming the first woman in East and Central Africa
+      to earn a doctorate.
+    </p>
+  </section>
+
+  <!-- GREEN BELT -->
+  <section id="green-belt">
+    <h2 class="reveal">The Green Belt Movement</h2>
+    <p class="reveal-left">
+      In 1977, Maathai founded the <strong>Green Belt Movement</strong> — a grassroots organisation
+      that empowered Kenyan women to plant trees, restore degraded land, and earn income in the
+      process. What began as a simple act of planting trees became a radical act of resistance.
+    </p>
+    <p class="reveal-right">
+      Under Moi's authoritarian government, she was beaten, jailed, and publicly ridiculed.
+      She kept planting. By the time she died, the movement had planted over <strong>47 million trees</strong>
+      across Africa and inspired similar programmes in more than 35 countries.
+    </p>
+
+    <!-- Animated tree counter -->
+    <div class="tree-counter reveal">
+      <div class="tree-counter-label">Trees Planted by the Green Belt Movement</div>
+      <div class="tree-counter-number" id="treeCount">0</div>
+      <div class="tree-counter-sub">million trees across Africa</div>
+      <div class="tree-icons">🌳🌲🌴🌳🌲</div>
+    </div>
+
+    <blockquote class="reveal">
+      <p>"In the course of history, there comes a time when humanity is called to shift to a new
+      level of consciousness, to reach a higher moral ground. A time when we have to shed our fear
+      and give hope to each other."</p>
+      <cite>— Wangari Maathai, Nobel Peace Prize Acceptance Speech, 2004</cite>
+    </blockquote>
+  </section>
+
+  <!-- ACCOMPLISHMENTS -->
+  <section id="accomplishments">
+    <h2 class="reveal">Key Accomplishments</h2>
+    <div class="achievements stagger-children">
+      <div class="achievement-card">
+        <p class="year">1971</p>
+        <h3>First Female PhD – East Africa</h3>
+        <p>First woman in East & Central Africa to earn a doctorate degree.</p>
+      </div>
+      <div class="achievement-card">
+        <p class="year">1977</p>
+        <h3>Green Belt Movement</h3>
+        <p>Founded a movement that planted 47M+ trees and empowered thousands of women.</p>
+      </div>
+      <div class="achievement-card">
+        <p class="year">2002</p>
+        <h3>Member of Parliament</h3>
+        <p>Elected to Kenya's National Assembly with 98% of the vote in Tetu constituency.</p>
+      </div>
+      <div class="achievement-card">
+        <p class="year">2003</p>
+        <h3>Assistant Minister</h3>
+        <p>Appointed Assistant Minister for Environment and Natural Resources under Kibaki.</p>
+      </div>
+      <div class="achievement-card">
+        <p class="year">2004</p>
+        <h3>Nobel Peace Prize</h3>
+        <p>First African woman to receive the Nobel Peace Prize — for sustainable development & democracy.</p>
+      </div>
+      <div class="achievement-card">
+        <p class="year">2006</p>
+        <h3>Unbowed</h3>
+        <p>Published her memoir, translated into 15+ languages and read worldwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEGACY -->
+  <section id="legacy">
+    <h2 class="reveal">Her Legacy</h2>
+    <p class="reveal">
+      Wangari Maathai showed the world that environmental conservation is a peace issue,
+      a women's rights issue, and a governance issue — all at once. She refused to separate
+      ecology from justice.
+    </p>
+    <p class="reveal">
+      Her legacy lives in every reforested hillside in the Rift Valley, in every woman who
+      learned that planting a seed is a political act, and in every Kenyan who understands
+      that a healthy democracy and healthy land are inseparable.
+    </p>
+
+    <div class="legacy-banner reveal">
+      "It's the little things citizens do. That's what will make the difference.
+      My little thing is planting trees."
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><span class="footer-leaf">🌿</span> Tribute page · HTML Fundamentals Project · 2025 <span class="footer-leaf">🌿</span></p>
+</footer>
+
+<script>
+/* ══════════════════════════════════
+   FALLING LEAVES CANVAS
+══════════════════════════════════ */
+(function() {
+  const canvas = document.getElementById('leaf-canvas');
+  const ctx = canvas.getContext('2d');
+  const LEAF_EMOJIS = ['🍃','🌿','🍀','🌱'];
+  let leaves = [];
+  let W, H;
+
+  function resize() {
+    W = canvas.width  = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function spawn() {
+    return {
+      x: Math.random() * W,
+      y: -30,
+      size: 12 + Math.random() * 14,
+      speed: 0.6 + Math.random() * 1.2,
+      drift: (Math.random() - 0.5) * 0.8,
+      rot: Math.random() * Math.PI * 2,
+      rotSpeed: (Math.random() - 0.5) * 0.04,
+      emoji: LEAF_EMOJIS[Math.floor(Math.random() * LEAF_EMOJIS.length)],
+      opacity: 0.4 + Math.random() * 0.5,
+      wobble: Math.random() * Math.PI * 2,
+      wobbleSpeed: 0.02 + Math.random() * 0.02,
+    };
+  }
+
+  for (let i = 0; i < 14; i++) {
+    const l = spawn();
+    l.y = Math.random() * H;
+    leaves.push(l);
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    leaves.forEach(l => {
+      ctx.save();
+      ctx.globalAlpha = l.opacity;
+      ctx.translate(l.x, l.y);
+      ctx.rotate(l.rot);
+      ctx.font = l.size + 'px serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(l.emoji, 0, 0);
+      ctx.restore();
+
+      l.y += l.speed;
+      l.x += l.drift + Math.sin(l.wobble) * 0.5;
+      l.rot += l.rotSpeed;
+      l.wobble += l.wobbleSpeed;
+
+      if (l.y > H + 40) Object.assign(l, spawn());
+    });
+
+    if (Math.random() < 0.015 && leaves.length < 22) leaves.push(spawn());
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ══════════════════════════════════
+   SCROLL REVEAL
+══════════════════════════════════ */
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger-children');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      // trigger h2 underline animation on parent section
+      const sec = e.target.closest('section');
+      if (sec) sec.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => observer.observe(el));
+
+/* ══════════════════════════════════
+   TREE COUNT ANIMATION
+══════════════════════════════════ */
+const counterEl = document.getElementById('treeCount');
+let counted = false;
+const counterObserver = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting && !counted) {
+    counted = true;
+    let start = 0, end = 47, duration = 1800;
+    let startTime = null;
+    function step(ts) {
+      if (!startTime) startTime = ts;
+      const p = Math.min((ts - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      counterEl.textContent = Math.floor(eased * end) + (p < 1 ? '' : '+');
+      if (p < 1) requestAnimationFrame(step);
+      else counterEl.textContent = '47+';
+    }
+    requestAnimationFrame(step);
+  }
+}, { threshold: 0.5 });
+counterObserver.observe(counterEl);
+
+/* ══════════════════════════════════
+   NAV DOTS
+══════════════════════════════════ */
+const dots = document.querySelectorAll('.nav-dot');
+const sections = ['hero','introduction','green-belt','accomplishments','legacy'];
+
+dots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    document.getElementById(dot.dataset.target).scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+const secObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = sections.indexOf(e.target.id);
+      if (idx > -1) {
+        dots.forEach(d => d.classList.remove('active'));
+        dots[idx].classList.add('active');
+      }
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(id => {
+  const el = document.getElementById(id);
+  if (el) secObserver.observe(el);
+});
+
+/* ══════════════════════════════════
+   CURSOR LEAF TRAIL
+══════════════════════════════════ */
+let lastLeaf = 0;
+document.addEventListener('mousemove', e => {
+  const now = Date.now();
+  if (now - lastLeaf < 120) return;
+  lastLeaf = now;
+  const leaf = document.createElement('span');
+  leaf.className = 'cursor-leaf';
+  leaf.textContent = ['🍃','🌿','🌱'][Math.floor(Math.random()*3)];
+  const dx = (Math.random() - 0.5) * 40;
+  const rot = (Math.random() - 0.5) * 180;
+  leaf.style.cssText = `left:${e.clientX - 8}px;top:${e.clientY - 8}px;--dx:${dx}px;--rot:${rot}deg`;
+  document.body.appendChild(leaf);
+  setTimeout(() => leaf.remove(), 1000);
+});
+</script>
+</body>
+</html>

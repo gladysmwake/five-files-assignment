@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lake Victoria – Encyclopedia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Linux+Libertine+Display&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link href="wikipedia.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <header class="wiki-header">
+    <div class="wiki-wordmark">🌐 <strong>Encyclopedia</strong></div>
+    <div class="wiki-search">
+      <input id="searchInput" type="text" placeholder="Search Encyclopedia…" onkeydown="if(event.key==='Enter') runSearch();"/>
+      <button id="searchBtn" type="button" onclick="runSearch()">Search</button>
+    </div>
+  </header>
+
+  <section class="ocean-hero" aria-label="Lake Victoria ocean theme hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Lake_Victoria_satellite.jpg/960px-Lake_Victoria_satellite.jpg" alt="Lake Victoria scenic view" />
+    <div class="ocean-overlay"></div>
+    <div class="wave wave-one"></div>
+    <div class="wave wave-two"></div>
+    <div class="ocean-copy">
+      <p class="eyebrow">Ocean-inspired discovery</p>
+      <h1 id="heroTitle">Lake Victoria</h1>
+      <p id="heroSub">A living lake of waves, fisheries, and East African stories.</p>
+      <p id="searchStatus" class="search-status">Type a topic and press Search to refresh the theme.</p>
+    </div>
+  </section>
+
+  <div class="wiki-container">
+    <article class="wiki-content clearfix">
+
+      <h1 class="page-title">Lake Victoria</h1>
+      <p class="page-subtitle">From the Open Encyclopedia</p>
+
+      <div class="notice">
+        This article is about the lake in East Africa. For other uses, see Lake Victoria (disambiguation).
+      </div>
+
+      <!-- INFOBOX -->
+      <aside class="infobox">
+        <div class="infobox-title">Lake Victoria</div>
+        <div class="infobox-hero-img">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Lake_Victoria_satellite.jpg/640px-Lake_Victoria_satellite.jpg"
+            alt="Lake Victoria satellite view"
+            onerror="this.parentElement.style.background='linear-gradient(160deg,#1a6e8a,#4ba3c3,#7dc4d8)'; this.style.display='none';"
+          />
+        </div>
+        <table>
+          <tr><td>Location</td><td>East Africa</td></tr>
+          <tr><td>Countries</td><td>Kenya, Uganda, Tanzania</td></tr>
+          <tr><td>Area</td><td>68,870 km²</td></tr>
+          <tr><td>Length</td><td>337 km</td></tr>
+          <tr><td>Width</td><td>250 km</td></tr>
+          <tr><td>Max depth</td><td>84 m</td></tr>
+          <tr><td>Volume</td><td>2,750 km³</td></tr>
+          <tr><td>Shore length</td><td>4,828 km</td></tr>
+          <tr><td>Type</td><td>Freshwater</td></tr>
+          <tr><td>Named for</td><td>Queen Victoria</td></tr>
+        </table>
+      </aside>
+
+      <!-- INTRO -->
+      <p>
+        <b>Lake Victoria</b> (also known as <b>Victoria Nyanza</b>) is one of the <a href="#">African Great Lakes</a>
+        and the world's largest tropical lake. It is also the world's second-largest freshwater lake by surface area,
+        surpassed only by <a href="#">Lake Superior</a> in North America. With a surface area of approximately
+        <b>68,870 km²</b>, Lake Victoria dominates the geography of East Africa.
+      </p>
+      <p>
+        The lake lies within the borders of three countries: <a href="#">Tanzania</a> (which holds 49% of its surface area),
+        <a href="#">Uganda</a> (45%), and <a href="#">Kenya</a> (6%). It is the primary reservoir of the <a href="#">Nile River</a>
+        and a critical water source for over 30 million people in the region.
+      </p>
+
+      <!-- STATS ROW -->
+      <div class="stats-row reveal-section">
+        <div class="stat-card"><div class="stat-value">68,870</div><div class="stat-label">km² surface area</div></div>
+        <div class="stat-card"><div class="stat-value">84 m</div><div class="stat-label">maximum depth</div></div>
+        <div class="stat-card"><div class="stat-value">4,828</div><div class="stat-label">km shoreline</div></div>
+        <div class="stat-card"><div class="stat-value">3,000+</div><div class="stat-label">islands</div></div>
+        <div class="stat-card"><div class="stat-value">30M+</div><div class="stat-label">people depend on it</div></div>
+        <div class="stat-card"><div class="stat-value">500+</div><div class="stat-label">cichlid species (historic)</div></div>
+      </div>
+
+      <!-- TABLE OF CONTENTS -->
+      <div class="toc">
+        <div class="toc-title">Contents</div>
+        <ol>
+          <li><a href="#history">History</a></li>
+          <li><a href="#geography">Geography</a></li>
+          <li><a href="#ecology">Ecology &amp; Wildlife</a></li>
+          <li><a href="#economy">Economic Importance</a></li>
+          <li><a href="#challenges">Environmental Challenges</a></li>
+          <li><a href="#references">References</a></li>
+        </ol>
+      </div>
+
+      <!-- PHOTO GALLERY -->
+      <div class="photo-gallery reveal-section">
+        <figure class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kisumu_port_lakevictoria.jpg/480px-Kisumu_port_lakevictoria.jpg"
+               alt="Kisumu port on Lake Victoria"
+               onerror="this.src=''; this.parentElement.style.background='#cee0f2'; this.style.display='none';">
+          <figcaption>Kisumu port, Kenya — a major gateway on Lake Victoria</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nile_perch_large.jpg/480px-Nile_perch_large.jpg"
+               alt="Nile perch"
+               onerror="this.src=''; this.parentElement.style.background='#d4e8d4'; this.style.display='none';">
+          <figcaption>Nile perch (<i>Lates niloticus</i>) — introduced in the 1950s</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Fishermen_Lake_Victoria.jpg/480px-Fishermen_Lake_Victoria.jpg"
+               alt="Fishermen on Lake Victoria"
+               onerror="this.src=''; this.parentElement.style.background='#d4eaf7'; this.style.display='none';">
+          <figcaption>Traditional fishing communities on the lake's shore</figcaption>
+        </figure>
+      </div>
+
+      <!-- HISTORY -->
+      <h2 class="section-title" id="history">History</h2>
+      <div class="reveal-section">
+        <h3 class="sub-title">Indigenous Knowledge</h3>
+        <p>
+          Long before European explorers arrived, Lake Victoria was known to local peoples by various names. The
+          <a href="#">Luo</a> people of western Kenya called it <i>Nam Lolwe</i> — meaning "the boundless lake." The
+          <a href="#">Baganda</a> of Uganda referred to it as <i>Nalubaale</i>, meaning "home of the gods."
+          These communities built rich civilizations on its shores, depending on the lake for fishing, trade, and spiritual life.
+        </p>
+
+        <h3 class="sub-title">European Discovery</h3>
+        <p>
+          British explorer <a href="#">John Hanning Speke</a> became the first European to reach the lake's shore on
+          3 August 1858. He named it after <a href="#">Queen Victoria</a> of the United Kingdom. Speke claimed it as
+          the source of the Nile — a claim disputed by fellow explorer <a href="#">Richard Francis Burton</a>,
+          sparking one of geography's most famous controversies.
+        </p>
+        <p>
+          <a href="#">Henry Morton Stanley</a> circumnavigated the lake in 1875, confirming Speke's claim and mapping
+          its full extent. His reports sparked intense colonial interest in the region.
+        </p>
+      </div>
+
+      <!-- GEOGRAPHY -->
+      <h2 class="section-title" id="geography">Geography</h2>
+      <div class="reveal-section">
+        <p>
+          Lake Victoria sits in a shallow depression in the East African plateau at an elevation of about
+          <b>1,133 metres</b> above sea level. Unlike the other Great Rift Valley lakes, Victoria is not a
+          rift lake — it was formed when westward-flowing rivers were dammed by geological uplift.
+        </p>
+        <p>
+          The lake has a highly irregular shoreline stretching 4,828 km, dotted with bays, peninsulas, and
+          over 3,000 islands. The largest island, <a href="#">Ukerewe</a>, is located in Tanzania.
+          <a href="#">Rusinga Island</a> in Kenya is significant for its palaeontological discoveries.
+        </p>
+      </div>
+
+      <!-- ECOLOGY -->
+      <h2 class="section-title" id="ecology">Ecology &amp; Wildlife</h2>
+      <div class="reveal-section">
+        <p>
+          Lake Victoria is renowned for its extraordinary <a href="#">cichlid</a> fish diversity. Before the
+          introduction of the <a href="#">Nile perch</a> (<i>Lates niloticus</i>) in the 1950s, the lake hosted
+          over <b>500 endemic cichlid species</b> — one of the most remarkable examples of rapid speciation on Earth.
+        </p>
+        <p>
+          The lake supports populations of <a href="#">hippopotamus</a>, <a href="#">Nile crocodile</a>,
+          and numerous waterbird species including the endangered <a href="#">Grey Crowned Crane</a>,
+          Uganda's national bird.
+        </p>
+      </div>
+
+      <!-- ECONOMY -->
+      <h2 class="section-title" id="economy">Economic Importance</h2>
+      <div class="reveal-section">
+        <p>
+          Lake Victoria supports the livelihoods of approximately <b>30–40 million people</b> across the three
+          riparian nations. Its fisheries — producing an estimated <b>1 million tonnes</b> of fish annually —
+          are among the most productive inland fisheries in the world.
+        </p>
+        <p>
+          The lake also facilitates trade between East African nations via ferry routes, and the
+          <a href="#">Victoria Nile</a> outflow drives <a href="#">Owen Falls Dam</a> (Nalubaale Dam) in Uganda,
+          generating critical hydroelectric power for the region.
+        </p>
+      </div>
+
+      <!-- CHALLENGES -->
+      <h2 class="section-title" id="challenges">Environmental Challenges</h2>
+      <div class="reveal-section">
+        <p>
+          Lake Victoria faces severe environmental pressures. The introduction of Nile perch led to the
+          extinction of an estimated <b>200+ endemic cichlid species</b>. Water hyacinth, an invasive plant
+          introduced from South America, periodically blankets large sections of the lake, choking oxygen
+          levels and disrupting fishing communities.
+        </p>
+        <p>
+          Industrial and agricultural runoff, sewage discharge, and deforestation of lake-shore areas have
+          contributed to <a href="#">eutrophication</a> and algal blooms. Regional bodies like the
+          <a href="#">Lake Victoria Basin Commission</a> coordinate efforts to address these threats.
+        </p>
+      </div>
+
+      <!-- REFERENCES -->
+      <section class="references reveal-section">
+        <h2 class="section-title" id="references">References</h2>
+        <ol>
+          <li>Speke, J.H. (1863). <i>Journal of the Discovery of the Source of the Nile</i>. William Blackwood and Sons.</li>
+          <li>Talling, J.F. (1966). "The Annual Cycle of Stratification and Phytoplankton Growth in Lake Victoria." <i>International Revue der Gesamten Hydrobiologie</i>.</li>
+          <li>Witte, F. et al. (1992). "The Destruction of an Endemic Species Flock." <i>Environmental Biology of Fishes</i>.</li>
+          <li>LVBC (Lake Victoria Basin Commission). Annual Reports, 2019–2023.</li>
+          <li>UNEP (2016). <i>Lake Victoria: Experience and Lessons Learned Brief</i>. United Nations Environment Programme.</li>
+        </ol>
+      </section>
+
+    </article>
+  </div>
+
+  <footer class="wiki-footer">
+    <p>This page was last edited on 12 June 2025. Content is available under the Open Encyclopedia License.</p>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const searchStatus = document.getElementById('searchStatus');
+    const heroTitle = document.getElementById('heroTitle');
+    const heroSub = document.getElementById('heroSub');
+
+    function applyTheme(query) {
+      const value = query.toLowerCase();
+      const themes = {
+        ocean: ['ocean', 'sea', 'wave', 'coast', 'fish', 'marine', 'tide'],
+        lake: ['lake', 'victoria', 'freshwater', 'river', 'water'],
+        forest: ['forest', 'tree', 'green', 'wildlife', 'nature'],
+        desert: ['desert', 'dry', 'sun', 'sand', 'arid']
+      };
+
+      let theme = 'lake';
+      if (themes.ocean.some(k => value.includes(k))) theme = 'ocean';
+      if (themes.forest.some(k => value.includes(k))) theme = 'forest';
+      if (themes.desert.some(k => value.includes(k))) theme = 'desert';
+
+      document.body.setAttribute('data-theme', theme);
+      document.documentElement.style.setProperty('--theme-accent', theme === 'ocean' ? '#1d9bf0' : theme === 'forest' ? '#2f9e44' : theme === 'desert' ? '#d97706' : '#2563c0');
+      document.documentElement.style.setProperty('--theme-surface', theme === 'ocean' ? '#eaf7ff' : theme === 'forest' ? '#edf7ef' : theme === 'desert' ? '#fff7ed' : '#f0f7ff');
+      document.documentElement.style.setProperty('--theme-text', theme === 'ocean' ? '#0f172a' : theme === 'forest' ? '#18311f' : theme === 'desert' ? '#422006' : '#202122');
+    }
+
+    function runSearch() {
+      const query = (searchInput.value || '').trim();
+      if (!query) {
+        searchStatus.textContent = 'Type a topic to refresh the ocean theme.';
+        return;
+      }
+
+      applyTheme(query);
+      heroTitle.textContent = query;
+      heroSub.textContent = `Showing an ${query.toLowerCase().includes('ocean') ? 'ocean' : query.toLowerCase().includes('forest') ? 'eco' : 'informative'} theme inspired by your search.`;
+      searchStatus.textContent = `Searching for “${query}” in a fresh theme…`;
+      window.open(`https://www.google.com/search?q=${encodeURIComponent(query)}`, '_blank', 'noopener');
+    }
+
+    // Animate section headings on scroll
+    const titles = document.querySelectorAll('.section-title');
+    const revealSections = document.querySelectorAll('.reveal-section');
+
+    const titleObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('animated');
+      });
+    }, { threshold: 0.3 });
+    titles.forEach(t => titleObs.observe(t));
+
+    const sectionObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    revealSections.forEach(s => sectionObs.observe(s));
+  </script>
+</body>
+</html>

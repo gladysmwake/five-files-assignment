@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Google</title>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="google.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ANIMATED BACKGROUND -->
+  <div class="bg-canvas" id="bgCanvas"></div>
+
+  <!-- VOICE MODAL -->
+  <div class="modal-overlay" id="voiceModal">
+    <div class="modal-card">
+      <span class="modal-mic">🎤</span>
+      <div class="modal-title">Listening…</div>
+      <div class="modal-sub">Speak now</div>
+      <button class="modal-close" onclick="closeModal()">Done</button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- TOP NAV -->
+  <nav class="top-nav">
+    <a href="https://mail.google.com" target="_blank">Gmail</a>
+    <a href="https://images.google.com" target="_blank">Images</a>
+    <a href="https://accounts.google.com" target="_blank" class="btn-sign-in">Sign in</a>
+  </nav>
+
+  <main>
+    <!-- LOGO + DOODLE -->
+    <div class="logo-container">
+      <!-- SVG doodle: flowers/petals orbiting the logo -->
+      <svg class="doodle-svg" viewBox="0 0 340 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Left flower (blue) -->
+        <g transform="translate(28,80)">
+          <ellipse cx="0" cy="-14" rx="6" ry="10" fill="#4285f4" opacity="0.75"/>
+          <ellipse cx="0" cy="14" rx="6" ry="10" fill="#4285f4" opacity="0.75"/>
+          <ellipse cx="-14" cy="0" rx="10" ry="6" fill="#4285f4" opacity="0.75"/>
+          <ellipse cx="14" cy="0" rx="10" ry="6" fill="#4285f4" opacity="0.75"/>
+          <ellipse cx="-10" cy="-10" rx="6" ry="9" fill="#4285f4" opacity="0.55" transform="rotate(-45)"/>
+          <ellipse cx="10" cy="-10" rx="6" ry="9" fill="#4285f4" opacity="0.55" transform="rotate(45)"/>
+          <circle cx="0" cy="0" r="6" fill="#fff" stroke="#4285f4" stroke-width="1.5"/>
+        </g>
+        <!-- Top-left flower (yellow) -->
+        <g transform="translate(72,20)">
+          <ellipse cx="0" cy="-11" rx="5" ry="8" fill="#fbbc05" opacity="0.8"/>
+          <ellipse cx="0" cy="11" rx="5" ry="8" fill="#fbbc05" opacity="0.8"/>
+          <ellipse cx="-11" cy="0" rx="8" ry="5" fill="#fbbc05" opacity="0.8"/>
+          <ellipse cx="11" cy="0" rx="8" ry="5" fill="#fbbc05" opacity="0.8"/>
+          <circle cx="0" cy="0" r="5" fill="#fff" stroke="#fbbc05" stroke-width="1.5"/>
+        </g>
+        <!-- Small red stars/flower top-right -->
+        <g transform="translate(268,18)">
+          <ellipse cx="0" cy="-10" rx="4.5" ry="7" fill="#ea4335" opacity="0.8"/>
+          <ellipse cx="0" cy="10" rx="4.5" ry="7" fill="#ea4335" opacity="0.8"/>
+          <ellipse cx="-10" cy="0" rx="7" ry="4.5" fill="#ea4335" opacity="0.8"/>
+          <ellipse cx="10" cy="0" rx="7" ry="4.5" fill="#ea4335" opacity="0.8"/>
+          <circle cx="0" cy="0" r="4.5" fill="#fff" stroke="#ea4335" stroke-width="1.5"/>
+        </g>
+        <!-- Right flower (green) -->
+        <g transform="translate(314,80)">
+          <ellipse cx="0" cy="-13" rx="5.5" ry="9" fill="#34a853" opacity="0.8"/>
+          <ellipse cx="0" cy="13" rx="5.5" ry="9" fill="#34a853" opacity="0.8"/>
+          <ellipse cx="-13" cy="0" rx="9" ry="5.5" fill="#34a853" opacity="0.8"/>
+          <ellipse cx="13" cy="0" rx="9" ry="5.5" fill="#34a853" opacity="0.8"/>
+          <ellipse cx="-9" cy="-9" rx="5" ry="8" fill="#34a853" opacity="0.55" transform="rotate(-45 -9 -9)"/>
+          <ellipse cx="9" cy="-9" rx="5" ry="8" fill="#34a853" opacity="0.55" transform="rotate(45 9 -9)"/>
+          <circle cx="0" cy="0" r="5.5" fill="#fff" stroke="#34a853" stroke-width="1.5"/>
+        </g>
+        <!-- Bottom-left green leaves -->
+        <g transform="translate(60,140)">
+          <ellipse cx="0" cy="-9" rx="4" ry="7" fill="#34a853" opacity="0.6"/>
+          <ellipse cx="9" cy="0" rx="7" ry="4" fill="#34a853" opacity="0.6"/>
+          <circle cx="0" cy="0" r="3.5" fill="#fff" stroke="#34a853" stroke-width="1"/>
+        </g>
+        <!-- Bottom-right yellow leaves -->
+        <g transform="translate(280,140)">
+          <ellipse cx="0" cy="-9" rx="4" ry="7" fill="#fbbc05" opacity="0.6"/>
+          <ellipse cx="-9" cy="0" rx="7" ry="4" fill="#fbbc05" opacity="0.6"/>
+          <circle cx="0" cy="0" r="3.5" fill="#fff" stroke="#fbbc05" stroke-width="1"/>
+        </g>
+        <!-- Tiny dots scattered -->
+        <circle cx="100" cy="10" r="3" fill="#ea4335" opacity="0.4"/>
+        <circle cx="240" cy="10" r="3" fill="#4285f4" opacity="0.4"/>
+        <circle cx="16" cy="50" r="2.5" fill="#fbbc05" opacity="0.5"/>
+        <circle cx="322" cy="50" r="2.5" fill="#ea4335" opacity="0.5"/>
+        <circle cx="16" cy="112" r="2.5" fill="#34a853" opacity="0.5"/>
+        <circle cx="322" cy="112" r="2.5" fill="#4285f4" opacity="0.5"/>
+      </svg>
+
+      <div class="google-logo" aria-label="Google">
+        <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span>
+      </div>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-wrapper">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          class="search-input"
+          id="searchInput"
+          type="text"
+          aria-label="Search"
+          autocomplete="off"
+          autofocus
+          oninput="handleInput(this.value)"
+          onkeydown="handleKey(event)"
+        />
+        <div class="search-tools">
+          <span title="Search by voice" onclick="openVoiceModal()">🎤</span>
+          <span title="Search by image" onclick="showToast('Image search coming soon!')">📷</span>
+        </div>
+      </div>
+      <!-- AUTOCOMPLETE -->
+      <div class="autocomplete-box" id="autocompleteBox"></div>
+    </div>
+
+    <div class="search-buttons">
+      <button class="search-btn" id="googleSearchBtn" onclick="doSearch()">Google Search</button>
+      <button class="search-btn" id="luckyBtn" onclick="doLucky()">I'm Feeling Lucky</button>
+    </div>
+
+    <div class="language-line">
+      Google offered in:
+      <a href="https://www.google.co.ke/?hl=sw" target="_blank">Kiswahili</a>
+      <a href="https://www.google.fr/?hl=fr" target="_blank">Français</a>
+      <a href="https://www.google.de/?hl=de" target="_blank">Deutsch</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      Kenya — based on your location
+      (<a href="#" onclick="showToast('Location settings opened')">Update location</a>)
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="https://www.google.com/intl/en/about/products" target="_blank">Advertising</a>
+        <a href="https://www.google.com/services/" target="_blank">Business</a>
+        <a href="https://about.google/" target="_blank">About</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://policies.google.com/privacy" target="_blank">Privacy</a>
+        <a href="https://policies.google.com/terms" target="_blank">Terms</a>
+        <a href="#" onclick="showToast('Settings opened')">Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ---- Floating bubbles background ---- */
+    const colors = ['#4285f4','#ea4335','#fbbc05','#34a853'];
+    const canvas = document.getElementById('bgCanvas');
+    for (let i = 0; i < 14; i++) {
+      const b = document.createElement('div');
+      const size = 20 + Math.random() * 80;
+      b.className = 'bubble';
+      b.style.cssText = `
+        width:${size}px; height:${size}px;
+        left:${Math.random()*100}%;
+        background:${colors[i%4]};
+        animation-duration:${12 + Math.random()*18}s;
+        animation-delay:${-Math.random()*20}s;
+      `;
+      canvas.appendChild(b);
+    }
+
+    /* ---- Ripple effect on buttons ---- */
+    document.querySelectorAll('.search-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const r = document.createElement('span');
+        r.className = 'ripple';
+        const rect = btn.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        r.style.width = r.style.height = size + 'px';
+        r.style.left = (e.clientX - rect.left - size/2) + 'px';
+        r.style.top  = (e.clientY - rect.top  - size/2) + 'px';
+        btn.appendChild(r);
+        r.addEventListener('animationend', () => r.remove());
+      });
+    });
+
+    /* ---- Autocomplete suggestions ---- */
+    const suggestions = [
+      'google translate', 'google maps', 'google drive',
+      'google docs', 'google meet', 'google chrome',
+      'good morning wishes', 'good recipes for dinner',
+      'weather today', 'news today', 'youtube'
+    ];
+    function handleInput(val) {
+      const box = document.getElementById('autocompleteBox');
+      if (!val.trim()) { box.innerHTML = ''; return; }
+      const matches = suggestions.filter(s => s.startsWith(val.toLowerCase())).slice(0,5);
+      box.innerHTML = matches.map(m =>
+        `<div class="autocomplete-item" onclick="selectSuggestion('${m}')">${m}</div>`
+      ).join('');
+    }
+    function selectSuggestion(val) {
+      document.getElementById('searchInput').value = val;
+      document.getElementById('autocompleteBox').innerHTML = '';
+      doSearch();
+    }
+    function handleKey(e) {
+      if (e.key === 'Enter') doSearch();
+    }
+
+    /* ---- Search functions ---- */
+    function doSearch() {
+      const q = document.getElementById('searchInput').value.trim();
+      if (!q) { showToast('Please enter a search term'); return; }
+      window.open(`https://www.google.com/search?q=${encodeURIComponent(q)}`, '_blank');
+    }
+    function doLucky() {
+      const q = document.getElementById('searchInput').value.trim();
+      if (!q) { showToast('Please enter a search term first'); return; }
+      window.open(`https://www.google.com/search?q=${encodeURIComponent(q)}&btnI=1`, '_blank');
+    }
+
+    /* ---- Voice modal ---- */
+    function openVoiceModal() {
+      document.getElementById('voiceModal').classList.add('open');
+      if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        const recog = new SR();
+        recog.lang = 'en-US';
+        recog.onresult = e => {
+          document.getElementById('searchInput').value = e.results[0][0].transcript;
+          closeModal();
+          setTimeout(doSearch, 300);
+        };
+        recog.onerror = () => { closeModal(); showToast('Voice not available'); };
+        recog.start();
+      }
+    }
+    function closeModal() {
+      document.getElementById('voiceModal').classList.remove('open');
+    }
+    document.getElementById('voiceModal').addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+
+    /* ---- Toast ---- */
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+  </script>
+</body>
+</html>

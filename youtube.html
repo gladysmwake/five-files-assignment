@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wangari Maathai — Nobel Peace Prize Speech</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+ <link href="youtube.css?v=2" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hd">
+  <a class="logo" href="#">
+    <div class="logo-mark">▶</div>
+    <span>Youtube</span>
+  </a>
+  <div class="search-wrap">
+    <input id="searchInput" type="text" placeholder="Search…" value="Wangari Maathai Nobel Prize Speech"/>
+    <button id="searchBtn" class="search-btn" type="button">⌕</button>
+  </div>
+  <div class="hd-right">
+    <button id="signInBtn" class="sign-in" type="button">Sign In</button>
+  </div>
+</header>
+
+<!-- MAIN LAYOUT -->
+<div class="main">
+
+  <!-- LEFT -->
+  <div class="video-col">
+
+    <div class="player-wrap">
+    <iframe
+        width="100%"
+        height="100%"
+        src="https://www.youtube.com/embed/yC9wZTJmDqA"
+        title="Wangari Maathai Nobel Peace Prize Speech"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    <h1 class="v-title">Wangari Maathai — Nobel Peace Prize Acceptance Speech, Oslo 2004</h1>
+
+    <div class="meta-row">
+      <div class="v-stats">3.2M views &nbsp;·&nbsp; Dec 10, 2004 &nbsp;<span class="v-tags">#Africa #Environment #Peace</span></div>
+      <div class="actions">
+        <button class="act-btn" id="likeBtn" onclick="toggleLike()">
+          <span class="like-icon">◈</span> <span id="likeCount">82K</span>
+        </button>
+        <button id="shareBtn" class="act-btn" type="button">↗ Share</button>
+        <button id="clipBtn" class="act-btn" type="button">✂ Clip</button>
+        <button id="moreBtn" class="act-btn" type="button">⋯ More</button>
+      </div>
+    </div>
+
+    <!-- CHANNEL ROW -->
+    <div class="channel-row">
+      <div class="ch-left">
+        <div class="ch-avatar">🌿</div>
+        <div>
+          <div class="ch-name">Nobel Prize Official</div>
+          <div class="ch-subs">2.1 Million Subscribers</div>
+        </div>
+      </div>
+      <button class="sub-btn" id="subBtn" onclick="toggleSub()">Subscribe</button>
+    </div>
+
+    <!-- PROGRESS / CHAPTERS -->
+    <div class="watch-progress">
+      <div class="wp-label" id="progressLabel">Continue Watching &nbsp;·&nbsp; 0% complete</div>
+      <div class="wp-track" id="progressTrack">
+        <div class="wp-fill" id="progressFill"></div>
+      </div>
+      <div class="wp-time">
+        <span id="currentTime">0:00</span>
+        <span id="totalTime">27:54</span>
+      </div>
+      <div class="chapters">
+        <span class="chapter" onclick="seekChapter(0, '0:00', this)">Opening</span>
+        <span class="chapter active" onclick="seekChapter(34, '9:32', this)">The Hummingbird Story</span>
+        <span class="chapter" onclick="seekChapter(55, '15:21', this)">Green Belt Movement</span>
+        <span class="chapter" onclick="seekChapter(80, '22:17', this)">Call to Action</span>
+      </div>
+    </div>
+
+    <!-- DESCRIPTION -->
+    <div class="desc-box">
+      <div class="desc-meta">3,217,448 views <span>·</span> Dec 10, 2004 <span>·</span> Oslo, Norway</div>
+      <div class="desc-content" id="descContent">
+        <p>Wangari Maathai's historic Nobel Peace Prize acceptance speech, delivered in Oslo, Norway. The first African woman to receive the Nobel Peace Prize, honoured for her contribution to sustainable development, democracy, and peace through the Green Belt Movement.</p>
+        <div class="quote-pull">
+          "In the course of history, there comes a time when humanity is called to shift to a new level of consciousness, to reach a higher moral ground. A time when we have to shed our fear and give hope to each other."
+        </div>
+        <br/>
+        <p>Over three decades, Maathai organised women across Kenya to plant more than 47 million trees, restoring degraded landscapes while simultaneously fighting for human rights and democratic governance under the Moi regime.</p>
+      </div>
+      <span class="show-more" id="showMoreBtn" onclick="toggleDesc()">Show more ↓</span>
+    </div>
+
+    <!-- COMMENTS -->
+    <div class="comments">
+      <div class="comments-head">
+        <span class="comments-count">1,847 Reflections</span>
+        <button class="sort-btn">≡ Sort by</button>
+      </div>
+
+      <div class="add-comment">
+        <div class="c-avatar">G</div>
+        <div class="c-input-wrap">
+          <input class="c-input" type="text" placeholder="Add a reflection…" id="commentInput" onfocus="showCommentBtns()" />
+          <div class="c-btns" id="commentBtns">
+            <button class="c-cancel" onclick="hideCommentBtns()">Cancel</button>
+            <button class="c-submit" onclick="postComment()">Post</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="commentsContainer">
+        <div class="comment" data-delay="0">
+          <div class="c-avatar" style="background:linear-gradient(135deg,#7a4f1a,#b8922a);">A</div>
+          <div class="c-body">
+            <div class="c-user">@amara_ke <span class="c-time">2 years ago</span></div>
+            <div class="c-text">Every Kenyan student should watch this. She planted 47 million trees while fighting a dictatorship. An absolute legend. 🌱🇰🇪</div>
+            <div class="c-actions">
+              <button class="c-like" onclick="likeComment(this)">◈ 3.4K</button>
+              <span class="c-reply">Reply</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment" data-delay="120">
+          <div class="c-avatar" style="background:linear-gradient(135deg,#3d5c3d,#4a8c4a);">Z</div>
+          <div class="c-body">
+            <div class="c-user">@zawadi_tz <span class="c-time">1 year ago</span></div>
+            <div class="c-text">"I will be a hummingbird. I will do the best I can." — one of the most powerful metaphors I've heard. She changed how I think about individual action entirely.</div>
+            <div class="c-actions">
+              <button class="c-like" onclick="likeComment(this)">◈ 1.8K</button>
+              <span class="c-reply">Reply</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment" data-delay="240">
+          <div class="c-avatar" style="background:linear-gradient(135deg,#1a3a2a,#2a6a4a);">M</div>
+          <div class="c-body">
+            <div class="c-user">@mwalimu_ug <span class="c-time">8 months ago</span></div>
+            <div class="c-text">She connected environmental conservation, women's rights, and democracy in one seamless argument. Nobody was doing that in 2004. This speech is still ahead of its time.</div>
+            <div class="c-actions">
+              <button class="c-like" onclick="likeComment(this)">◈ 952</button>
+              <span class="c-reply">Reply</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="autoplay-row">
+      <span class="autoplay-label">Autoplay</span>
+      <div class="toggle on" id="autoToggle" role="switch" aria-checked="true" tabindex="0"></div>
+    </div>
+
+    <div class="up-next-label">Up Next</div>
+
+    <div class="rec-card">
+      <div class="rec-thumb" style="background:linear-gradient(135deg,#1a3a2a,#0d9488);">🌍<span class="rec-dur">18:32</span></div>
+      <div class="rec-info">
+        <div class="rec-title">The Green Belt Movement — How One Woman Planted 47 Million Trees</div>
+        <div class="rec-channel">DW Documentary</div>
+        <div class="rec-views">1.4M views · 3 years ago</div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-thumb" style="background:linear-gradient(135deg,#0f1e35,#1a4a8a);">🏆<span class="rec-dur">12:04</span></div>
+      <div class="rec-info">
+        <div class="rec-title">Nobel Peace Prize 2004 — Ceremony Highlights</div>
+        <div class="rec-channel">Nobel Prize Official</div>
+        <div class="rec-views">680K views · 3 years ago</div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-thumb" style="background:linear-gradient(135deg,#2c1810,#7a4020);">📖<span class="rec-dur">24:15</span></div>
+      <div class="rec-info">
+        <div class="rec-title">Unbowed: A Memoir — Wangari Maathai in Conversation</div>
+        <div class="rec-channel">TED Archive</div>
+        <div class="rec-views">2.2M views · 5 years ago</div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-thumb" style="background:linear-gradient(135deg,#0a2010,#1a5c2a);">🌿<span class="rec-dur">8:47</span></div>
+      <div class="rec-info">
+        <div class="rec-title">Kenya's Environmental Revolution — BBC Africa</div>
+        <div class="rec-channel">BBC Africa</div>
+        <div class="rec-views">445K views · 2 years ago</div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-thumb" style="background:linear-gradient(135deg,#2a1a08,#8a5010);">✊<span class="rec-dur">31:50</span></div>
+      <div class="rec-info">
+        <div class="rec-title">African Women Who Changed History — Full Documentary</div>
+        <div class="rec-channel">Africa Untold</div>
+        <div class="rec-views">3.1M views · 4 years ago</div>
+      </div>
+    </div>
+
+  </aside>
+</div>
+
+<script>
+  const video = document.getElementById('videoPlayer');
+  let autoplayEnabled = true;
+
+  function formatTime(seconds) {
+    const safe = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
+    const m = Math.floor(safe / 60);
+    const s = safe % 60;
+    return `${m}:${String(s).padStart(2, '0')}`;
+  }
+
+  function updateProgressUI() {
+    if (!video) return;
+    const current = video.currentTime || 0;
+    const total = video.duration || 1;
+    const pct = Math.min(100, (current / total) * 100);
+    const fill = document.getElementById('progressFill');
+    const label = document.getElementById('progressLabel');
+    const currentTime = document.getElementById('currentTime');
+    const totalTime = document.getElementById('totalTime');
+
+    if (fill) fill.style.width = `${pct}%`;
+    if (label) label.textContent = `Continue Watching · ${Math.round(pct)}% complete`;
+    if (currentTime) currentTime.textContent = formatTime(current);
+    if (totalTime) totalTime.textContent = formatTime(total);
+  }
+
+  function seekToPercent(pct) {
+    if (!video) return;
+    const total = video.duration || 1;
+    video.currentTime = (pct / 100) * total;
+    updateProgressUI();
+  }
+
+  function setActiveChapter(pct, time, el) {
+    document.querySelectorAll('.chapter').forEach(c => c.classList.remove('active'));
+    if (el) el.classList.add('active');
+    document.getElementById('progressFill').style.width = `${pct}%`;
+    document.getElementById('currentTime').textContent = time;
+    if (video) {
+      const total = video.duration || 1;
+      video.currentTime = (pct / 100) * total;
+    }
+  }
+
+  function toggleAutoplay() {
+    autoplayEnabled = !autoplayEnabled;
+    const toggle = document.getElementById('autoToggle');
+    toggle.classList.toggle('on', autoplayEnabled);
+    toggle.setAttribute('aria-checked', String(autoplayEnabled));
+    if (video) {
+      if (autoplayEnabled) video.play().catch(() => {});
+      else video.pause();
+    }
+  }
+
+  if (video) {
+    video.addEventListener('timeupdate', updateProgressUI);
+    video.addEventListener('loadedmetadata', updateProgressUI);
+    video.addEventListener('play', updateProgressUI);
+    video.addEventListener('pause', updateProgressUI);
+  }
+
+  // Comment animations on load
+  window.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.comment').forEach(c => {
+      const delay = parseInt(c.dataset.delay || 0);
+      setTimeout(() => c.classList.add('visible'), 600 + delay);
+    });
+
+    document.getElementById('searchBtn')?.addEventListener('click', () => {
+      const query = document.getElementById('searchInput').value.trim();
+      if (!query) return;
+      window.open(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, '_blank', 'noopener');
+    });
+
+    document.getElementById('signInBtn')?.addEventListener('click', () => {
+      const btn = document.getElementById('signInBtn');
+      btn.textContent = btn.textContent === 'Sign In' ? 'Signed In ✓' : 'Sign In';
+    });
+
+    document.getElementById('shareBtn')?.addEventListener('click', async () => {
+      const url = window.location.href;
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: document.title, text: 'Watch this video', url });
+        } else if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(url);
+          document.getElementById('shareBtn').textContent = 'Link Copied';
+          setTimeout(() => (document.getElementById('shareBtn').textContent = '↗ Share'), 1200);
+        }
+      } catch (error) {
+        console.warn('Share failed', error);
+      }
+    });
+
+    document.getElementById('clipBtn')?.addEventListener('click', () => {
+      const btn = document.getElementById('clipBtn');
+      btn.textContent = 'Clip Ready';
+      setTimeout(() => (btn.textContent = '✂ Clip'), 1200);
+    });
+
+    document.getElementById('moreBtn')?.addEventListener('click', () => {
+      document.getElementById('descContent').classList.toggle('expanded');
+      document.getElementById('moreBtn').textContent = document.getElementById('descContent').classList.contains('expanded') ? '⋯ Less' : '⋯ More';
+    });
+
+    document.getElementById('autoToggle')?.addEventListener('click', toggleAutoplay);
+    document.getElementById('autoToggle')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleAutoplay();
+      }
+    });
+  });
+
+  // Like button
+  let liked = false;
+  function toggleLike() {
+    liked = !liked;
+    const btn = document.getElementById('likeBtn');
+    const count = document.getElementById('likeCount');
+    btn.classList.toggle('liked', liked);
+    count.textContent = liked ? '82,001' : '82K';
+  }
+
+  // Subscribe
+  let subscribed = false;
+  function toggleSub() {
+    subscribed = !subscribed;
+    const btn = document.getElementById('subBtn');
+    btn.classList.toggle('subscribed', subscribed);
+    btn.textContent = subscribed ? '✓ Subscribed' : 'Subscribe';
+  }
+
+  // Description expand
+  let expanded = false;
+  function toggleDesc() {
+    expanded = !expanded;
+    document.getElementById('descContent').classList.toggle('expanded', expanded);
+    document.getElementById('showMoreBtn').textContent = expanded ? 'Show less ↑' : 'Show more ↓';
+  }
+
+  // Comment system
+  function showCommentBtns() {
+    document.getElementById('commentBtns').style.display = 'flex';
+  }
+  function hideCommentBtns() {
+    document.getElementById('commentBtns').style.display = 'none';
+    document.getElementById('commentInput').value = '';
+  }
+  function postComment() {
+    const input = document.getElementById('commentInput');
+    const text = input.value.trim();
+    if (!text) return;
+    const container = document.getElementById('commentsContainer');
+    const el = document.createElement('div');
+    el.className = 'comment';
+    el.innerHTML = `
+      <div class="c-avatar" style="background:linear-gradient(135deg,#2c1810,#b8922a);">G</div>
+      <div class="c-body">
+        <div class="c-user">@gladys <span class="c-time">just now</span></div>
+        <div class="c-text">${text.replace(/</g,'&lt;')}</div>
+        <div class="c-actions">
+          <button class="c-like" onclick="likeComment(this)">◈ 0</button>
+          <span class="c-reply">Reply</span>
+        </div>
+      </div>`;
+    container.prepend(el);
+    setTimeout(() => el.classList.add('visible'), 50);
+    hideCommentBtns();
+  }
+
+  // Like a comment
+  function likeComment(btn) {
+    const wasLiked = btn.classList.contains('liked');
+    btn.classList.toggle('liked');
+    btn.style.color = wasLiked ? '' : 'var(--gold)';
+    const parts = btn.textContent.trim().split(' ');
+    const num = parseInt(parts[1].replace(/[^0-9]/g, '')) || 0;
+    btn.textContent = `◈ ${wasLiked ? num - 1 : num + 1}`;
+    if (!wasLiked) btn.style.color = 'var(--gold)';
+    else btn.style.color = '';
+  }
+
+  // Progress bar scrubbing
+  document.getElementById('progressTrack')?.addEventListener('click', (e) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const pct = Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100));
+    seekToPercent(pct);
+  });
+
+  // Chapter clicks
+  function seekChapter(pct, time, el) {
+    setActiveChapter(pct, time, el);
+  }
+</script>
+</body>
+</html>
